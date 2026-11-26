@@ -1,11 +1,11 @@
 module github.com/exgamer/gosdk-redis-core
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/alicebob/miniredis/v2 v2.40.0
 	github.com/davecgh/go-spew v1.1.1
-	github.com/exgamer/gosdk-core v1.3.0
+	github.com/exgamer/gosdk-core v1.3.1
 	github.com/redis/go-redis/v9 v9.23.0
 )
 
